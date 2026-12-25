@@ -16,7 +16,5 @@ Làm sạch dữ liệu trên SQL Server → xây dựng mô hình và measure �
 - [Dashboard (PDF)](ChurnDashboard.pdf)
 - [Mã SQL làm sạch dữ liệu](ChurnSQL.sql)
 - [File Power BI](ChurnDashboard.pbix)
-- <img width="897" height="502" alt="image" src="https://github.com/user-attachments/assets/395db244-fc88-465f-83a3-7498c2c9c8c1" />
-- <img width="886" height="502" alt="image" src="https://github.com/user-attachments/assets/45d1c2a4-dc6e-4cf1-8113-cd973f08a3ba" />
 
 
