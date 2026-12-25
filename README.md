@@ -1,10 +1,10 @@
 # telco-churn-analysis
-Phân tích khách hàng rời bỏ dịch vụ viễn thông bằng SQL Server và Power BI
-**Công cụ:** SQL Server, Power Query, DAX, Power BI
-**Dữ liệu:** IBM Telco Customer Churn (dữ liệu mô phỏng, 7.043 khách hàng)
-## Quy trình
+Phân tích khách hàng rời bỏ dịch vụ viễn thông bằng SQL Server và Power BI  
+**Công cụ:** SQL Server, Power Query, DAX, Power BI  
+**Dữ liệu:** IBM Telco Customer Churn (dữ liệu mô phỏng, 7.043 khách hàng)  
+## Quy trình  
 Làm sạch dữ liệu trên SQL Server → xây dựng mô hình và measure → dashboard → đề xuất hành động
-## Phát hiện chính
+## Phát hiện chính  
 - Tỷ lệ rời bỏ chung: 26,54%
 - Xét về nhân khẩu học, khách cao tuổi và khách chưa có bạn đời cũng có tỷ lệ rời bỏ cao hơn đáng kể so với các nhóm còn lại
 - Hợp đồng theo tháng có tỷ lệ rời bỏ cao nhất 42,71%, hợp đồng 2 năm chỉ 2,83%
