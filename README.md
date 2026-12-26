@@ -1,5 +1,5 @@
 # telco-churn-analysis
-Phân tích khách hàng rời bỏ dịch vụ viễn thông bằng SQL Server và Power BI  
+Phân tích nguyên nhân rời bỏ dịch vụ viễn thông bằng SQL Server và Power BI  
 **Công cụ:** SQL Server, Power Query, DAX, Power BI  
 **Dữ liệu:** IBM Telco Customer Churn (dữ liệu mô phỏng, 7.043 khách hàng)  
 ## Quy trình  
